@@ -25,6 +25,12 @@ public class Main {
             System.out.println("3. Exit");
             System.out.print("Choose an option: ");
 
+            if (!scanner.hasNextInt()) {
+                if (!scanner.hasNext()) break;
+                scanner.nextLine();
+                System.out.println("Invalid choice. Try again.");
+                continue;
+            }
             int choice = scanner.nextInt();
 
             if (choice == 1) {
